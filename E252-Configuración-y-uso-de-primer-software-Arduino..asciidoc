@@ -7,3 +7,8 @@ En la siguiente experiencia se realiza el acercamiento a lo que es el software a
 . Cables de colores
 . Potenciómetro
 . Placa Arduino Uno.
+
+3. Descripción del método seguido.
+
+La experiencia inicia con la descarga del software arduino. Para ello, se debe ingresar a la pagina Arduino.cc
+Una vez adentro, se debe ir a la sección de descargas. Luego, se debe hacer click donde dice "software". Inmediatamente aparecerá una pestaña en donde aparecerá la opción Dowload. Aquí se debe descargar el software.
