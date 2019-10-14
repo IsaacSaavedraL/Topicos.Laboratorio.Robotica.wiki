@@ -1,0 +1,9 @@
+1. Resumen.
+
+En la siguiente experiencia se realiza el acercamiento a lo que es el software arduino. Para ello, inicialmente se debe descargar el software desde la pagina oficial de Arduino. Posteriormente, se realiza el armado y configuración de dos circuitos, uno caracterizado simplemente por una resistencia y un led, mientras que el otro estará constituido por un potenciómetro y un led. La experiencia finaliza una vez se termina de analizar el segundo circuito.
+
+2. Instrumentos empleados.
+. Led
+. Cables de colores
+. Potenciómetro
+. Placa Arduino Uno.
