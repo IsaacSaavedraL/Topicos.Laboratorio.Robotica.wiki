@@ -7,8 +7,20 @@ En la siguiente experiencia se realiza el acercamiento a lo que es el software a
 . Cables de colores
 . Potenciómetro
 . Placa Arduino Uno.
+. Protoboard
 
 3. Descripción del método seguido.
 
 La experiencia inicia con la descarga del software arduino. Para ello, se debe ingresar a la pagina Arduino.cc
 Una vez adentro, se debe ir a la sección de descargas. Luego, se debe hacer click donde dice "software". Inmediatamente aparecerá una pestaña en donde aparecerá la opción Dowload. Aquí se debe descargar el software.
+
+https://vvcap.com/rjpAGUot9
+
+Una vez descargado el software, se procede al armado del primer circuito.
+Para esto, se conectan los cables al protoboard, y el otro extremo del cable se conecta con el pin 13 del arduino. También se conectan la resistencia y el led. 
+El circuito debería quedar armado de la siguiente forma.
+
+http://vvcap.com/3j6ZpHHqA
+
+Una vez armado el circuito, se conecta el arduino al notebook, para asi, a travez del software, cargar el codigo correspondiente que permitira encender y apagar el led, variando los tiempos y el "delay" entre cada apagado y encendido.
+
