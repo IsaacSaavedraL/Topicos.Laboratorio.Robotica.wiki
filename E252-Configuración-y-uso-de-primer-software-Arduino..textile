@@ -26,4 +26,13 @@ Una vez armado el circuito, se conecta el arduino al notebook, para asi, a trave
 
 Una vez terminado el circuito, se realiza el armado del segundo circuito. Esta  vez, se utiliza un potenciómetro en vez de la resistencia (Indicado como R1 en la siguiente imagen). El objetivo es el mismo, lograr el encendido del led, pero esta vez variando la resistencia del potenciómetro, para así ver en el software como es el comportamiento de la señal que recibe el arduino.
 
-Para realizar la conexión, se conecta a tierra el protoboard y el potenciómetro. Luego, se conecta el Led al pin13 y el Potenciómetro, mientras que se conecta la salida del potenciómetro es conectada al pinA0.
+Para realizar la conexión, se conecta a tierra el protoboard y el potenciómetro. Luego, se conecta el Led al pin13 y el Potenciómetro, mientras que la salida del potenciómetro es conectada al pinA0. El esquema del circuito debería quedar de la siguiente forma.
+
+<img src="https://vvcap.com/img/zJiJYqv9g.png">
+
+4. Análisis y conclusiones.
+
+La experiencia de laboratorio se desarrollo con éxito, hubo algunos problemas relacionados principalmente a la conexión de la sala, debido a que en este sector de la universidad la conexión no es de las mejores.
+Se identifica la plataforma arduino como una plataforma de de desarrollo de fácil acceso, ya que no es necesario tener grandes conocimiento de informática para poder usarla (como el autor de este informe), así como también su obtención es muy económica. Como esta plataforma es de código libre, cualquier empresa, diseñador, o usuario con el conocimiento suficiente, puede crear su propia placa arduino, y trabajar de manera similar a la original.
+
+Otra característica importante de arduino, es que es capaz de interpretar casi cualquier tipo de señal, siempre que se cuente con el sensor adecuado (temperatura, presión, fuerza, etc), de manera que estas señales pueden ser traducidas en señales eléctricas, las cuales viajan a una velocidad extremadamente rápida, lo cual se pudo apreciar al momento de variar la velocidad de encendido del led. Se llego a un punto en donde el delay era inferior a 0,1 segundos, en donde la vista humana no era capaz de captar el apagado del led, sin embargo al mirar de re ojo el led, si se lograba percibir su apagado, ademas de que gracias a la configuración, se sabia que esta siendo apagado.
