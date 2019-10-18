@@ -24,4 +24,6 @@ El circuito debería quedar armado de la siguiente forma.
 
 Una vez armado el circuito, se conecta el arduino al notebook, para asi, a travez del software, cargar el codigo correspondiente que permitirá encender y apagar el led, variando los tiempos y el "delay" entre cada apagado y encendido.
 
-Una vez terminado el circuito, al armado del segundo circuito. Esta  vez, se utiliza un potenciometro en vez de la resistencia (Indicado como R1 en la siguiente imagen). El objetivo es el mismo, lograr el encendido del led, pero esta vez variando la resistencia del potenciometro, para asi ver en el software como es el comportamiento de la señal que recibe el arduino, esto mediante 
+Una vez terminado el circuito, se realiza el armado del segundo circuito. Esta  vez, se utiliza un potenciómetro en vez de la resistencia (Indicado como R1 en la siguiente imagen). El objetivo es el mismo, lograr el encendido del led, pero esta vez variando la resistencia del potenciómetro, para así ver en el software como es el comportamiento de la señal que recibe el arduino.
+
+Para realizar la conexión, se conecta a tierra el protoboard y el potenciómetro. Luego, se conecta el Led al pin13 y el Potenciómetro, mientras que se conecta la salida del potenciómetro es conectada al pinA0.
